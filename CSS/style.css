@@ -419,6 +419,8 @@ p  { color: var(--muted); }
 .site-footer { background: var(--navy-dark); border-top: 2px solid var(--gold); padding: 64px 0 26px; }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; }
 .site-footer .brand-mark { color: var(--white); }
+.footer-logo { display: inline-block; }
+.footer-logo img { height: 62px; width: auto; }
 .footer-tag { font-size: 0.86rem; color: rgba(255,255,255,0.55); margin-top: 14px; max-width: 30ch; }
 .footer-col h4 {
   font-family: var(--sans); font-size: 0.66rem; font-weight: 700;
@@ -485,6 +487,7 @@ p  { color: var(--muted); }
   .page-hero { padding: 96px 0 56px; }
   .cta-band .container { flex-direction: column; align-items: flex-start; }
   .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .footer-logo img { height: 54px; }
 
   .mobile-bar {
     display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
