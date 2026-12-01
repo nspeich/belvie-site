@@ -40,16 +40,63 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  /* --- formulaire : pas encore de backend --- */
+  /* --- formulaire : envoi vers info@belvie.com.py (FormSubmit, sans backend) --- */
   var form = document.querySelector('.quote-form');
   if (form) {
+    var status = form.querySelector('.form-status');
+    var submitBtn = form.querySelector('button[type="submit"]');
+
+    var setStatus = function (text, ok) {
+      if (!status) return;
+      status.textContent = text;
+      status.classList.toggle('is-error', !ok);
+      status.classList.toggle('is-ok', ok);
+    };
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var note = form.querySelector('.form-note');
-      if (note) {
-        note.textContent = 'Gracias. El envío del formulario se conectará próximamente: mientras tanto, escríbenos por WhatsApp.';
-        note.style.color = '#b8942e';
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
       }
+
+      var payload = {};
+      new FormData(form).forEach(function (value, key) {
+        payload[key] = value;
+      });
+
+      var endpoint = form.action.replace('/info@belvie.com.py', '/ajax/info@belvie.com.py');
+      var label = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Enviando…';
+      }
+      setStatus('', true);
+
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (data && String(data.success) === 'true') {
+            form.reset();
+            setStatus('Gracias. Tu solicitud fue enviada: te respondemos en menos de 24 horas.', true);
+          } else {
+            setStatus('No pudimos enviar el formulario. Escríbenos por WhatsApp al +595 994 900 040 o a info@belvie.com.py.', false);
+          }
+        })
+        .catch(function () {
+          setStatus('No pudimos enviar el formulario. Escríbenos por WhatsApp al +595 994 900 040 o a info@belvie.com.py.', false);
+        })
+        .then(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = label;
+          }
+        });
     });
   }
 

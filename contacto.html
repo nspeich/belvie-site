@@ -82,7 +82,11 @@
         <div>
           <span class="eyebrow">Formulario</span>
           <h2>Solicitar presupuesto</h2>
-          <form class="quote-form" style="margin-top:24px" novalidate>
+          <form class="quote-form" style="margin-top:24px" action="https://formsubmit.co/info@belvie.com.py" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="Nueva solicitud de presupuesto · belvie.com.py" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
             <div class="form-row">
               <div class="form-field">
                 <label for="nombre">Nombre y apellido</label>
@@ -138,6 +142,7 @@
               <textarea id="mensaje" name="mensaje" rows="4" placeholder="Estilo, horario, servicios que necesitas..."></textarea>
             </div>
             <button class="btn btn--gold" type="submit" style="width:100%">Enviar solicitud</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
             <p class="form-note">Tus datos se utilizan únicamente para responder a tu solicitud. Ver <a href="aviso-legal.html" style="color:#b8942e">aviso legal</a>.</p>
           </form>
         </div>
