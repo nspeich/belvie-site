@@ -156,7 +156,12 @@ p  { color: var(--muted); }
   color: var(--white); overflow: hidden;
 }
 .hero__media { position: absolute; inset: 0; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: center 58%; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: center center; }
+/* sur ordinateur, la bannière prend le format exact de la photo :
+   toute la façade reste visible et centrée, sans recadrage */
+@media (min-width: 900px) {
+  .hero { min-height: 0; aspect-ratio: 1536 / 900; }
+}
 .hero__media::after {
   content: ""; position: absolute; inset: 0;
   background:
