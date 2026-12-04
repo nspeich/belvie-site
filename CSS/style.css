@@ -65,9 +65,7 @@ p  { color: var(--muted); }
 
 .rule { width: 56px; height: 2px; background: var(--gold); margin: 20px 0 0; }
 
-/* ==============================
-   BOUTONS
-   ============================== */
+/* BOUTONS */
 .btn {
   display: inline-block;
   font-size: 0.76rem; font-weight: 700;
@@ -97,9 +95,7 @@ p  { color: var(--muted); }
 }
 .link-arrow:hover { border-color: var(--gold); gap: 14px; }
 
-/* ==============================
-   HEADER
-   ============================== */
+/* HEADER */
 .site-header {
   position: sticky; top: 0; z-index: 100;
   background: rgba(245,240,232,0.96);
@@ -147,9 +143,7 @@ p  { color: var(--muted); }
   color: var(--navy); font-size: 1rem; letter-spacing: 0.1em;
 }
 
-/* ==============================
-   HERO
-   ============================== */
+/* HERO */
 .hero {
   position: relative; min-height: 86vh;
   display: flex; align-items: flex-end;
@@ -216,9 +210,7 @@ p  { color: var(--muted); }
 .crumbs a:hover { color: var(--gold-lt); }
 .crumbs span { color: var(--gold-lt); }
 
-/* ==============================
-   CARTES / GRILLES
-   ============================== */
+/* CARTES / GRILLES */
 .grid { display: grid; gap: 28px; }
 .grid--2 { grid-template-columns: repeat(2, 1fr); }
 .grid--3 { grid-template-columns: repeat(3, 1fr); }
@@ -254,9 +246,7 @@ p  { color: var(--muted); }
 .split p + p { margin-top: 14px; }
 .split .btn-row { margin-top: 28px; }
 
-/* ==============================
-   LISTES
-   ============================== */
+/* LISTES */
 .list-rule { display: flex; flex-direction: column; gap: 18px; }
 .list-rule li {
   padding-left: 20px; border-left: 2px solid var(--gold);
@@ -271,9 +261,7 @@ p  { color: var(--muted); }
 .list-split li { font-size: 0.95rem; color: var(--muted); padding-left: 20px; border-left: 2px solid var(--gold); }
 .list-split li strong { color: var(--navy); font-weight: 700; }
 
-/* ==============================
-   PRESTATIONS (grille numérotée)
-   ============================== */
+/* PRESTATIONS (grille numérotée) */
 .presta-grid { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--border); border-left: 1px solid var(--border); }
 .presta {
   border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
@@ -282,9 +270,7 @@ p  { color: var(--muted); }
 .presta__num { font-family: var(--serif); font-size: 0.85rem; color: var(--gold); display: block; margin-bottom: 10px; }
 .presta__name { font-size: 0.9rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
 
-/* ==============================
-   TARIFS
-   ============================== */
+/* TARIFS */
 .price-table { width: 100%; border-collapse: collapse; background: var(--white); }
 .price-table th, .price-table td { text-align: left; padding: 18px 22px; border-bottom: 1px solid rgba(200,184,154,0.7); }
 .price-table th {
@@ -305,9 +291,7 @@ p  { color: var(--muted); }
 .price-extra { font-size: 0.82rem; color: var(--muted); margin-top: 8px; font-style: italic; }
 .price-note { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
 
-/* ==============================
-   GALERIE
-   ============================== */
+/* GALERIE */
 .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .gallery-item { position: relative; overflow: hidden; background: var(--navy); }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
@@ -330,9 +314,7 @@ p  { color: var(--muted); }
 .crop-d img { object-position: 50% 85%; }
 .crop-e img { object-position: 60% 30%; }
 
-/* ==============================
-   CITATION / SAVOIR-FAIRE
-   ============================== */
+/* CITATION / SAVOIR-FAIRE */
 .quote-band { background: var(--navy); color: var(--white); padding: 78px 0; text-align: center; }
 .quote-band blockquote {
   font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.75rem);
@@ -348,9 +330,7 @@ p  { color: var(--muted); }
 .figure__num { font-family: var(--serif); font-size: 2rem; color: var(--gold); display: block; line-height: 1; }
 .figure__label { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
 
-/* ==============================
-   FAQ
-   ============================== */
+/* FAQ */
 .faq-group + .faq-group { margin-top: 46px; }
 .faq-category {
   font-family: var(--sans); font-size: 0.72rem; font-weight: 700;
@@ -377,9 +357,7 @@ p  { color: var(--muted); }
 }
 .faq-a p { font-size: inherit; }
 
-/* ==============================
-   CONTACT
-   ============================== */
+/* CONTACT */
 .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; }
 .form-field { margin-bottom: 18px; }
 .form-field label {
@@ -411,9 +389,7 @@ p  { color: var(--muted); }
 .map-frame { border: 1px solid var(--border); margin-top: 24px; background: var(--white); }
 .map-frame iframe { display: block; width: 100%; height: 320px; border: 0; }
 
-/* ==============================
-   BANDEAU CTA
-   ============================== */
+/* BANDEAU CTA */
 .cta-band { background: var(--navy-dark); padding: 76px 0; }
 .cta-band .container {
   display: flex; align-items: center; justify-content: space-between;
@@ -422,18 +398,14 @@ p  { color: var(--muted); }
 .cta-band h2 { color: var(--white); max-width: 20ch; }
 .cta-band p { color: rgba(255,255,255,0.66); margin-top: 12px; max-width: 52ch; }
 
-/* ==============================
-   AVISO LEGAL
-   ============================== */
+/* AVISO LEGAL */
 .legal-body h2 { font-size: 1.2rem; margin: 38px 0 12px; }
 .legal-body h2:first-child { margin-top: 0; }
 .legal-body p { font-size: 0.94rem; margin-bottom: 12px; }
 .legal-body ul { display: flex; flex-direction: column; gap: 6px; margin: 0 0 14px; }
 .legal-body li { font-size: 0.94rem; color: var(--muted); padding-left: 18px; border-left: 2px solid var(--border); }
 
-/* ==============================
-   FOOTER
-   ============================== */
+/* FOOTER */
 .site-footer { background: var(--navy-dark); border-top: 2px solid var(--gold); padding: 64px 0 26px; }
 .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; }
 .site-footer .brand-mark { color: var(--white); }
@@ -459,9 +431,7 @@ p  { color: var(--muted); }
 /* barre d'action mobile */
 .mobile-bar { display: none; }
 
-/* ==============================
-   RESPONSIVE
-   ============================== */
+/* RESPONSIVE */
 @media (max-width: 1000px) {
   .grid--4, .presta-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
